@@ -1,4 +1,8 @@
-# DeveloperPortfolio
+## Live Portfolio
+
+Visit my deployed developer portfolio:
+
+https://namandev-lab.github.io/DeveloperPortfolio/# DeveloperPortfolio
 
 Welcome to my Developer Portfolio!
 
