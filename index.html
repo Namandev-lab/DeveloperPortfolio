@@ -1,0 +1,435 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naman Chhillar | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg: #0b1511;
+    --surface: #12231b;
+    --green: #38a169;
+    --mint: #a7f3d0;
+    --white: #f0fdf4;
+    --muted: #a7b8ad;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--white);
+    line-height: 1.7;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(11,21,17,0.95);
+    border-bottom: 1px solid #263d30;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--mint);
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--mint);
+}
+
+section {
+    padding: 90px 10%;
+    scroll-margin-top: 75px;
+}
+
+.hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tag {
+    color: var(--mint);
+    letter-spacing: 2px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.15;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    color: var(--mint);
+}
+
+.hero h3 {
+    color: #b9d8c4;
+    margin-bottom: 18px;
+}
+
+.hero p, .about p {
+    color: var(--muted);
+    max-width: 580px;
+}
+
+.profile-image {
+    width: 320px;
+    height: 370px;
+    object-fit: cover;
+    object-position: center 30%;
+    border: 3px solid var(--green);
+    border-radius: 24px;
+    box-shadow: 15px 15px 0 #183a29;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.btn {
+    padding: 12px 23px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    background: var(--green);
+    color: white;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #267548;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--green);
+    color: var(--mint);
+}
+
+.section-label {
+    color: var(--mint);
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: 34px;
+    margin: 10px 0 30px;
+}
+
+.about-box {
+    background: var(--surface);
+    padding: 35px;
+    border: 1px solid #294535;
+    border-radius: 15px;
+}
+
+.skills, .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--surface);
+    padding: 25px;
+    border: 1px solid #294535;
+    border-radius: 14px;
+    transition: 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--green);
+}
+
+.card h3 {
+    color: var(--mint);
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.skill-tag {
+    display: inline-block;
+    padding: 7px 13px;
+    margin: 5px;
+    background: #1c3828;
+    border: 1px solid #315d42;
+    color: var(--mint);
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.project-number {
+    color: var(--green);
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.contact-box {
+    background: linear-gradient(135deg, #173c29, #12231b);
+    border: 1px solid #315d42;
+    border-radius: 18px;
+    padding: 40px;
+}
+
+.contact a {
+    color: var(--mint);
+    text-decoration: none;
+}
+
+.contact p {
+    margin: 12px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #263d30;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+@media(max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 55px;
+    }
+
+    .profile-image {
+        width: 240px;
+        height: 280px;
+    }
+
+    .hero p {
+        margin: auto;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Naman.dev</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="tag">Welcome to my portfolio</div>
+
+        <h1>Hi, I'm <span>Naman Chhillar.</span></h1>
+
+        <h3>Data Science Student & Aspiring Developer</h3>
+
+        <p>
+            I am a first-year B.Tech Data Science student
+            interested in programming, web development and
+            exploring the world of technology. I enjoy learning
+            through practical projects and continuous improvement.
+        </p>
+
+        <div class="buttons">
+            <a href="#projects" class="btn">Explore Projects</a>
+            <a href="https://github.com/Namandev-lab"
+               class="btn btn-outline" target="_blank">
+               GitHub Profile
+            </a>
+        </div>
+    </div>
+
+    <img src="images/profile.jpg"
+         alt="Naman Chhillar"
+         class="profile-image">
+</section>
+
+<section id="about">
+    <div class="section-label">Introduction</div>
+    <h2>About Me</h2>
+
+    <div class="about-box">
+        <p>
+            I am pursuing B.Tech in Data Science at
+            K.R. Mangalam University. I am building my
+            foundation in programming, web development,
+            Linux and problem-solving.
+            <br><br>
+            I believe in learning by building projects
+            and exploring new technologies. I am currently
+            learning basic JavaScript and UI/UX design.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="section-label">What I work with</div>
+    <h2>My Skills</h2>
+
+    <div class="skills">
+        <div class="card">
+            <h3>Programming</h3>
+            <span class="skill-tag">Python</span>
+        </div>
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">Basic JavaScript</span>
+        </div>
+
+        <div class="card">
+            <h3>Tools & Systems</h3>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">Bash</span>
+        </div>
+
+        <div class="card">
+            <h3>Other Concepts</h3>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">JSON</span>
+            <span class="skill-tag">UI/UX Learning</span>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="section-label">My work</div>
+    <h2>Featured Projects</h2>
+
+    <div class="projects">
+        <div class="card">
+            <div class="project-number">PROJECT 01</div>
+            <h3>Campus Connect</h3>
+            <p>
+                A college-focused website created using
+                HTML and CSS.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="project-number">PROJECT 02</div>
+            <h3>Travel Agency Website</h3>
+            <p>
+                A travel website project built using
+                HTML and CSS.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="project-number">PROJECT 03</div>
+            <h3>Expense Tracker</h3>
+            <p>
+                A beginner Python project for tracking expenses.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="project-number">PROJECT 04</div>
+            <h3>DeveloperPortfolio</h3>
+            <p>
+                A repository documenting Linux commands,
+                Bash scripts, API work and portfolio development.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <div class="contact-box">
+        <div class="section-label">Let's connect</div>
+        <h2>Get In Touch</h2>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/Namandev-lab"
+               target="_blank">Namandev-lab</a>
+        </p>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/naman-chhillar-8a937b380/"
+               target="_blank">My LinkedIn Profile</a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Naman Chhillar | Built with HTML & CSS
+</footer>
+
+</body>
+</html>
+
