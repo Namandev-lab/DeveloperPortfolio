@@ -1,0 +1,36 @@
+==================================
+       SYSTEM INFORMATION
+==================================
+User: root
+Date: Sun Dec  6 14:33:09 UTC 2026
+
+Operating System:
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+
+CPU Information:
+Architecture:                            aarch64
+CPU(s):                                  10
+On-line CPU(s) list:                     0-9
+Vendor ID:                               Apple
+
+Memory Information:
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       451Mi       6.8Gi       568Ki       644Mi       7.3Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+Disk Information:
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         224G  1.3G  211G   1% /
+tmpfs            64M     0   64M   0% /dev
+shm              64M     0   64M   0% /dev/shm
+host            229G  167G   62G  73% /workspace
+/dev/vda1       224G  1.3G  211G   1% /etc/hosts
+tmpfs           4.0K     0  4.0K   0% /proc/scsi
+
+Top 3 CPU Processes:
+    PID COMMAND         %CPU
+      1 bash             0.0
+    192 sysinfo.sh       0.0
+    200 ps               0.0
+
+System information completed.
